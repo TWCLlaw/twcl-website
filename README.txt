@@ -1,5 +1,1 @@
-TWCL website v0.2 — local static preview
-Extract the ZIP and open index.html. Original supplied logo artwork cropped to remove outer whitespace; Real Estate Law branding throughout. No alternate logo.
-Do not deploy publicly yet. Noindex is not access control. Before launch: transfer exact biographies, obtain approved portraits and local photography with usage rights, confirm office manager routing, configure secure form and payment link, review advertising and accessibility, verify hosting/DNS and preserve email records. Preview form sends no data.
-
-Version 0.3: approved Hayden Olson portrait added to homepage and attorney page. Other portraits remain pending.
+TWCL v0.7 development preview. Upload all files at repository root. Existing logo.png, logo-navy.png and attorney JPGs remain unchanged. User reports Dreamstime licenses; verify commercial use and required credits before final launch. Skyline Chris Boswell 105748592; map Jacqueline Dazey 125573865; sunset Patricia Elaine Thomas 185580651; alley filename 313986009, supplied credit 314169015 requires reconciliation. Biographies, legacy portraits, development photos, contact/payment integrations and compliance testing pending. Preview is public, noindex is not access control.
