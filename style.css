@@ -10,3 +10,6 @@ header img{width:clamp(200px,24vw,300px);display:block}.footer-logo{width:250px;
 .attorney-portrait,.team .attorney-portrait{width:100%;max-width:290px;height:auto;aspect-ratio:1/1;object-fit:cover;object-position:center!important;}
 
 .insight-body{max-width:960px;margin:auto}.insight-body h2{font-size:30px;margin-top:36px}.insight-card h3 a{text-decoration:none;font-weight:400}.insight-card h3 a:hover{text-decoration:underline}.review-note{border-left:3px solid #7890a8;padding:12px 16px;background:#e8edf3}.insight-card{overflow-wrap:anywhere}nav a[aria-current=page]{text-decoration:underline}
+
+/* v1.4 article readability */
+.insight-body{max-width:1000px;padding-inline:clamp(24px,6vw,72px)}.insight-body li{margin:.35em 0}.insight-body hr{border:0;border-top:1px solid #dbe4ed;margin:32px 0}.resource-download{margin:32px 0}.insight-body a{overflow-wrap:anywhere}
