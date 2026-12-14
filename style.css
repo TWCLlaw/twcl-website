@@ -8,3 +8,5 @@ header img{width:clamp(200px,24vw,300px);display:block}.footer-logo{width:250px;
 
 /* v0.8: consistent portrait frames */
 .attorney-portrait,.team .attorney-portrait{width:100%;max-width:290px;height:auto;aspect-ratio:1/1;object-fit:cover;object-position:center!important;}
+
+.insight-body{max-width:960px;margin:auto}.insight-body h2{font-size:30px;margin-top:36px}.insight-card h3 a{text-decoration:none;font-weight:400}.insight-card h3 a:hover{text-decoration:underline}.review-note{border-left:3px solid #7890a8;padding:12px 16px;background:#e8edf3}.insight-card{overflow-wrap:anywhere}nav a[aria-current=page]{text-decoration:underline}
